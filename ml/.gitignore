@@ -1,0 +1,9 @@
+# Generated data, model binaries, and diagnostic output
+data/raw/*.csv
+data/processed/*.csv
+models/*.joblib
+reports/*.json
+reports/*.png
+__pycache__/
+.pytest_cache/
+*.py[cod]

@@ -1,0 +1,27 @@
+{
+  "model_version": "1.0.0",
+  "model_name": "HistGradientBoostingRegressor",
+  "feature_names": [
+    "route_code",
+    "weekday",
+    "hour",
+    "is_weekend",
+    "is_peak",
+    "is_holiday",
+    "is_event",
+    "lag_1",
+    "lag_24",
+    "rolling_24"
+  ],
+  "routes": [
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "route_codes": {
+    "R1": 0,
+    "R2": 1,
+    "R3": 2
+  },
+  "uncertainty_90_abs_residual": 9.650836717241054
+}
